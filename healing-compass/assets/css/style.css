@@ -1,0 +1,181 @@
+:root {
+    --primary-blue: #0284c7; /* Vibrant Blue */
+    --hover-blue: #0369a1;
+    --navy-blue: #0f172a;
+    --bg-white: #ffffff;
+    --bg-soft: #f1f5f9;
+    --text-main: #334155; /* Dark Slate for paragraphs */
+    --text-heading: #0f172a; /* Near black for titles */
+    --border-light: #e2e8f0;
+    --accent-blue: #e0f2fe;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-white);
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Force White Transitions */
+section, header, footer, .container-fluid {
+    background-color: var(--bg-white);
+}
+
+/* Minimalist Navbar - High Contrast */
+.navbar {
+    background: var(--bg-white);
+    border-bottom: 2px solid var(--border-light);
+    padding: 1.2rem 0;
+}
+
+.navbar-brand {
+    color: var(--primary-blue) !important;
+    font-size: 1.6rem;
+    font-weight: 800;
+}
+
+.nav-link {
+    color: var(--text-heading) !important;
+    font-weight: 600;
+    margin: 0 10px;
+}
+
+.nav-link:hover {
+    color: var(--primary-blue) !important;
+}
+
+/* Hero Section - Airy & Clean */
+.hero {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 100%);
+}
+
+h1 { color: var(--text-heading); font-weight: 800; }
+p.lead { color: var(--text-main); }
+
+/* Minimal Blue Cards - Visibility Fixed */
+.plant-card, .healer-card, .auth-card {
+    background: var(--bg-white);
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    padding: 30px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.plant-card:hover {
+    border-color: var(--primary-blue);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.plant-card i {
+    color: var(--primary-blue);
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.plant-card h3 {
+    color: var(--text-heading);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.plant-card p {
+    color: var(--text-main) !important;
+    opacity: 1 !important;
+}
+
+/* Buttons */
+.btn-blue {
+    background-color: var(--primary-blue);
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-weight: 600;
+    border: none;
+    transition: all 0.2s;
+}
+
+.btn-blue:hover {
+    background-color: var(--hover-blue);
+    color: #fff;
+    transform: scale(1.02);
+}
+
+.btn-outline-blue {
+    border: 2px solid var(--primary-blue);
+    color: var(--primary-blue);
+    padding: 10px 28px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+/* Authentication Pages */
+.auth-bg {
+    background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.form-control {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid var(--border-light);
+    background-color: #fff;
+    color: var(--text-main);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--text-heading);
+}
+
+/* Chatbot Design */
+.chat-window {
+    background: var(--bg-white);
+    border-radius: 24px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.chat-header {
+    background: var(--primary-blue);
+    padding: 20px;
+}
+
+.message-user {
+    background: var(--primary-blue);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 18px 18px 2px 18px;
+}
+
+.message-aura {
+    background: var(--bg-soft);
+    color: var(--text-main);
+    padding: 12px 18px;
+    border-radius: 18px 18px 18px 2px;
+}
+
+/* Sidebar for Dashboards - White Minimal */
+.sidebar {
+    background-color: var(--bg-white);
+    border-right: 2px solid var(--border-light);
+}
+
+.sidebar-link {
+    color: var(--text-main);
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.sidebar-link.active, .sidebar-link:hover {
+    background-color: var(--accent-blue);
+    color: var(--primary-blue);
+}
+
+
